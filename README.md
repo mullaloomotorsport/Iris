@@ -65,6 +65,14 @@ flowchart LR
     S -->|Wi-Fi| O[Orb<br/>pit wall]
 ```
 
+## Documentation
+
+| Document | Contents |
+|---|---|
+| [User manual](USER_MANUAL.md) | Mounting, wiring, setting the position, reading values, firmware updates, troubleshooting |
+| [CAN interface](INTERFACE.md) | CAN IDs and frame layouts, for integrators |
+| [Changelog](CHANGELOG.md) | Firmware and board changes |
+
 ## Engineering repository
 
 This is a public showcase. The engineering repository (design files, firmware source and test data) is private, and is available to investors and partners under NDA. Ask through the contact below.
